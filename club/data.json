@@ -1,20 +1,20 @@
 {
  "date": "2026-12-03",
  "title": "Thursday, Dec 3",
- "sit": "Morning",
+ "sit": "Evening",
  "weapon": "Gun season: rifle, muzzleloader, shotgun or bow",
- "updated": "Thu Dec 3, 4:20 AM · AccuWeather Mebane · tap any stand for route + reasons",
+ "updated": "Thu Dec 3, 9:45 AM · AccuWeather Mebane · tap any stand for route + reasons",
  "hero": {
   "legalStart": "6:41 AM",
   "sunrise": "7:11 AM",
-  "sitEnd": "10:45 AM",
+  "sitEnd": "5:33 PM",
   "sunset": "5:03 PM",
   "legalEnd": "5:33 PM",
   "wake": "",
   "leave": "",
   "inStand": ""
  },
- "why": "Cold, clear-ish and light: WSW 2 mph at first light, turning SW 4-5 by 7-8 and SW 6 by 10-11; gusts under 10. 30-31° at first light (feels ~32, frosty), still 31 at 8, 38 by 9, 46 by 10. Pressure 30.28 and rising under high pressure; dry. Picks are stands that want a SW wind, then favorites and recent reports: #9B, #24, #22 and #5. #15, #30, #9L, #11, #17A and #26 put scent onto their lanes today. Saw something? Tap 🦌 Deer / 🩸 Blood / ✅ Found, tap the map, then 👥 Send to club.",
+ "why": "Mild, mostly cloudy and a steady light breeze: SW 6-7 mph (gusts 12-14) from 1 to 4, easing SSW 5 by sunset. 59° when you climb in, 62 at 2, 57 at 4, 53 at sunset and ~50 at legal end. Pressure 30.34 and steady, starting to ease ahead of Friday's rain; dry tonight. Picks are stands that want a SW wind, then favorites and recent reports: #9B, #24, #22 and #5. #15, #30, #9L, #11, #17A and #26 put scent onto their lanes today. Saw something? Tap 🦌 Deer / 🩸 Blood / ✅ Found, tap the map, then 👥 Send to club.",
  "legal": [
   [
    "Season",
@@ -30,100 +30,101 @@
   ],
   [
    "Legal light",
-   "Starts 6:41 AM (sunrise 7:11)."
+   "Ends 5:33 PM (sunset 5:03)."
   ]
  ],
  "wind": {
   "from": "SW",
   "fromDeg": 225,
-  "speed": "2-6 mph; gusts under 10",
-  "later": "WSW 2 at 5-6, WSW 4 at 7, SW 5 at 8-9, SW 6 at 10-11",
-  "note": "Near calm WSW at first light, so morning thermals (cold air sliding downhill into the creek bottoms) steer scent until ~8. Then a steady light SW."
+  "speed": "5-7 mph; gusts 12-14",
+  "later": "SW 7 at 12-2, SW 6 at 3-4, SSW 5 at 5-6",
+  "note": "Steady light SW all afternoon, easing and backing SSW at sunset. Evening thermals rise as it cools, so scent lifts off the low ground late."
  },
  "hourly": [
   [
-   "5am",
-   30,
-   "WSW",
-   2,
-   7,
-   0
-  ],
-  [
-   "6am",
-   30,
-   "WSW",
-   2,
-   7,
-   0
-  ],
-  [
-   "7am",
-   31,
-   "WSW",
-   4,
-   6,
-   0
-  ],
-  [
-   "8am",
-   31,
+   "12pm",
+   57,
    "SW",
-   5,
    7,
+   12,
    0
   ],
   [
-   "9am",
-   38,
+   "1pm",
+   59,
    "SW",
-   5,
-   8,
+   7,
+   14,
    0
   ],
   [
-   "10am",
-   46,
+   "2pm",
+   62,
+   "SW",
+   7,
+   13,
+   0
+  ],
+  [
+   "3pm",
+   61,
    "SW",
    6,
-   8,
+   12,
    0
   ],
   [
-   "11am",
+   "4pm",
+   57,
+   "SW",
+   6,
+   12,
+   0
+  ],
+  [
+   "5pm",
    53,
-   "SW",
-   6,
-   10,
+   "SSW",
+   5,
+   12,
+   0
+  ],
+  [
+   "6pm",
+   50,
+   "SSW",
+   5,
+   13,
    0
   ]
  ],
  "sitHours": [
-  "7am",
-  "8am",
-  "9am",
-  "10am"
+  "1pm",
+  "2pm",
+  "3pm",
+  "4pm",
+  "5pm"
  ],
  "conditions": [
   [
    "Temp",
-   "30-31° at first light (feels ~32), 31 at 8, 38 by 9, 46 by 10, 53 at 11"
+   "59° at 1, 62 at 2, 61 at 3, 57 at 4, 53 at sunset, ~50 at legal end"
   ],
   [
    "Pressure",
-   "30.28 and rising (high overhead)"
+   "30.34 and steady, easing late ahead of Friday's front"
   ],
   [
    "Sky",
-   "Partly cloudy at dawn, then mostly sunny (20-35% cloud)"
+   "Mostly cloudy (75-95%)"
   ],
   [
    "Rain",
-   "Dry (0%)"
+   "Dry (0%); showers Fri afternoon, storms Fri night"
   ],
   [
    "Moon",
-   "Waning crescent, ~33%; rises after midnight, high in the south at dawn"
+   "Waning crescent, ~28%; rises after midnight, down during the sit"
   ],
   [
    "Rut",
@@ -212,9 +213,9 @@
    ],
    "yd": 720,
    "fromRoute": true,
-   "why": "Favorite box; faces SW, and SW/S/W are all its good winds, so scent drifts NE behind the box, off the #9 field. Deer enter the field from the SE edge and cross to the NW corner.",
-   "pro": "Wind right all morning; long looks across the field as it gets light.",
-   "con": "Popular: have a backup. \"9\" on the door claims 9L too."
+   "why": "Favorite box; faces SW, and SW/S/W are all its good winds, so scent drifts NE behind the box, off the #9 field. Bullwinkle was on a cam at 9L, and the field's evening route runs SE edge → NW corner.",
+   "pro": "Wind in your face the whole sit; long rifle looks across the field at last light.",
+   "con": "Popular since the Bullwinkle clip: have a backup. \"9\" on the door claims 9L too."
   },
   {
    "id": "24",
@@ -321,9 +322,9 @@
    ],
    "yd": 980,
    "fromRoute": true,
-   "why": "Faces SW; SW/S/W are its good winds. Does are steady here, and in November the tall-racked 8-pt and his doe crossed the field behind it heading NW in the morning.",
-   "pro": "Feeder at 20 yd; wind in your face the whole sit. Second-rut bucks will check does here.",
-   "con": "Morning deer here have shown up behind the stand (~90 yd); longest walk (~980 yd)."
+   "why": "Faces SW; SW/S/W are its good winds, so scent goes NE behind. Does are steady here and the tall-racked 8-pt tended a doe here in November.",
+   "pro": "Feeder at 20 yd; wind fits every hour. Second-rut bucks will check does here.",
+   "con": "Longest walk (~980 yd); go slow in the 60° afternoon so you don't sweat."
   },
   {
    "id": "22",
@@ -422,8 +423,8 @@
    ],
    "yd": 830,
    "fromRoute": true,
-   "why": "Faces W over the select cut; SW is a good wind, so scent goes NE toward the property line. Two lanes meet at the stand.",
-   "pro": "Open cut out front, long rifle looks; close to the #24 doe area.",
+   "why": "Faces W over the select cut; SW is a good wind, so scent goes NE toward the property line. Close to the #24 doe area.",
+   "pro": "Open cut out front, long rifle looks; wind holds all evening.",
    "con": "Blank sits here this season; ~830-yd walk."
   },
   {
@@ -485,9 +486,9 @@
    ],
    "yd": 330,
    "fromRoute": true,
-   "why": "Faces WSW; WSW and SW are good winds here. Unpressured: few sits this season, on the Duke Forest line.",
+   "why": "Faces WSW; WSW and SW are good winds here. Unpressured: nobody has sat it this season, on the Duke Forest line.",
    "pro": "Short walk (~330 yd); wind straight in your face.",
-   "con": "Fewer recent reports than the top three (button buck reported)."
+   "con": "Fewer recent reports than the top three (button buck reported); SSW at sunset is a slight quarter."
   },
   {
    "id": "16",
@@ -610,7 +611,7 @@
    ],
    "yd": 940,
    "fromRoute": true,
-   "why": "Faces W; SW is a good wind, so scent goes NE off the #16–#15 trail's south end. Bucks used this trail in November.",
+   "why": "Faces W; SW is a good wind, so scent goes NE off the #16–#15 trail's south end. Closest good-wind stand to the #15 cut edge where Bullwinkle showed in the evening.",
    "pro": "Clean trail shots (72 yd S, 78 yd N).",
    "con": "Below the top 4: SW leans scent toward the north end of the trail; long walk (~940 yd); shots out front go through branches."
   },
@@ -1083,9 +1084,9 @@
    ],
    "yd": 710,
    "fromRoute": true,
-   "why": "Favorite; faces SE. SW is a crosswind here, so scent goes NE along the stand's left side.",
-   "pro": "Spike reported here; good rifle lanes.",
-   "con": "Below the top 4: crosswind, not in your face; better on S/SE."
+   "why": "Favorite; faces SE. SW is a crosswind here, so scent goes NE along the stand's left side. Spike reported here.",
+   "pro": "Good rifle lanes; SSW at sunset is a little better.",
+   "con": "Below the top 4: crosswind most of the sit; better on S/SE."
   },
   {
    "id": "17",
@@ -1464,9 +1465,9 @@
    ],
    "yd": 590,
    "fromRoute": true,
-   "why": "Faces S; SW is a quartering wind, scent goes NE behind-left. Doe reported near here.",
-   "pro": "Shorter walk (~590 yd) from the Parking Pond.",
-   "con": "Below the top 4: W is a bad wind here and the dawn WSW is close to it."
+   "why": "Faces S; SW is a quartering wind, scent goes NE behind-left. Does reported near here.",
+   "pro": "Shorter walk (~590 yd) from the Parking Pond; SSW late is close to its good S wind.",
+   "con": "Below the top 4: SW for most of the sit sits near its bad W wind."
   }
  ],
  "taken": [],
@@ -3175,7 +3176,7 @@
   "wake": "",
   "inStand": "",
   "leave": "",
-  "note": "Thu PM: SW 6-7 (gusts ~12-14), 57-62° and mostly cloudy, dry. SW-wind picks: #9B, #24, #22, #5."
+  "note": "Fri AM: SSW ~6 (gusts to 15), low-mid 40s at first light warming fast, cloudy; showers likely in the afternoon. S/SW picks: #9B, #24, #20A, #17."
  },
  "parking": [
   36.198592,
@@ -3253,7 +3254,7 @@
    ],
    "yd": 720,
    "fromRoute": true,
-   "why": "Faces NW; SW pushes scent NE toward the road to #16 where the does went in November. Save it for a NW/W wind.",
+   "why": "Faces NW; SW pushes scent NE across the cut edge and the road to #16. Bullwinkle evening spot, but save it for a NW/W wind.",
    "tag": "Wrong wind"
   },
   {
@@ -4233,7 +4234,7 @@
    ],
    "yd": 250,
    "fromRoute": true,
-   "why": "Faces E over the field; WSW-SW drifts scent NE across the field it watches.",
+   "why": "Faces E over the field; SW drifts scent NE across the field it watches.",
    "tag": "Wrong wind"
   }
  ],
@@ -4266,92 +4267,91 @@
   "W": "the #19A cutoff"
  },
  "wx": {
-  "src": "AccuWeather Mebane, 4:16 AM Thu",
-  "headline": "Cold, frosty start: 30-31° at first light (feels ~32), slow to warm until 8, then 46 by 10. Near-calm WSW at dawn, steady light SW 5-6 after 8. Dry.",
-  "sky": "Partly cloudy at dawn, then mostly sunny",
+  "src": "AccuWeather Mebane, 9:38 AM Thu",
+  "headline": "Mild and cloudy: 59-62° most of the sit, cooling to 53 at sunset. Steady light SW 6-7 (gusts 12-14), easing SSW 5 by dark. Dry.",
+  "sky": "Mostly cloudy",
   "rain": "Dry (0%)",
   "hours": [
    [
-    "5am",
-    30,
-    "WSW",
-    2,
-    7,
-    0
-   ],
-   [
-    "6am",
-    30,
-    "WSW",
-    2,
-    7,
-    0
-   ],
-   [
-    "7am",
-    31,
-    "WSW",
-    4,
-    6,
-    0
-   ],
-   [
-    "8am",
-    31,
+    "12pm",
+    57,
     "SW",
-    5,
     7,
+    12,
     0
    ],
    [
-    "9am",
-    38,
+    "1pm",
+    59,
     "SW",
-    5,
-    8,
+    7,
+    14,
     0
    ],
    [
-    "10am",
-    46,
+    "2pm",
+    62,
+    "SW",
+    7,
+    13,
+    0
+   ],
+   [
+    "3pm",
+    61,
     "SW",
     6,
-    8,
+    12,
     0
    ],
    [
-    "11am",
+    "4pm",
+    57,
+    "SW",
+    6,
+    12,
+    0
+   ],
+   [
+    "5pm",
     53,
-    "SW",
-    6,
-    10,
+    "SSW",
+    5,
+    12,
+    0
+   ],
+   [
+    "6pm",
+    50,
+    "SSW",
+    5,
+    13,
     0
    ]
   ],
   "marks": {
-   "6am": "6:41 legal",
-   "7am": "7:11 sunrise"
+   "5pm": "5:03 sunset · 5:33 legal end"
   },
   "notes": [
    [
-    "Coldest",
-    "30° at 5-6 AM (feels ~32)"
+    "Warmest",
+    "62° at 2 PM"
    ],
    [
-    "Warmest",
-    "53° at 11 AM"
+    "Coolest",
+    "~50° by legal end"
    ],
    [
     "Scent",
-    "Drifts ENE at first light, then NE"
+    "Drifts NE, then NNE by sunset"
    ],
    [
     "Pressure",
-    "30.28 and rising (high pressure)"
+    "30.34 steady, easing late (rain Fri)"
    ],
    [
     "Moon",
-    "Waning crescent, ~33%; high in the south at dawn"
+    "Waning crescent, ~28%; not up during the sit"
    ],
    [
     "Rut",
@@ -4376,5 +4376,5 @@
   36.1979,
   -79.27529
  ],
- "altLabel": "Thursday evening option"
+ "altLabel": "Friday morning option"
 }
