@@ -1,20 +1,20 @@
 {
- "date": "2026-12-02",
- "title": "Wednesday, Dec 2",
- "sit": "Evening",
+ "date": "2026-12-03",
+ "title": "Thursday, Dec 3",
+ "sit": "Morning",
  "weapon": "Gun season: rifle, muzzleloader, shotgun or bow",
- "updated": "Wed Dec 2, 9:45 AM · AccuWeather Mebane · tap any stand for route + reasons",
+ "updated": "Thu Dec 3, 4:20 AM · AccuWeather Mebane · tap any stand for route + reasons",
  "hero": {
-  "legalStart": "6:40 AM",
-  "sunrise": "7:10 AM",
-  "sitEnd": "5:33 PM",
+  "legalStart": "6:41 AM",
+  "sunrise": "7:11 AM",
+  "sitEnd": "10:45 AM",
   "sunset": "5:03 PM",
   "legalEnd": "5:33 PM",
   "wake": "",
   "leave": "",
   "inStand": ""
  },
- "why": "Mild, sunny and light: SW 5-6 mph early, easing SSW 4 by 3, then S-SSE 4-5 at sunset; gusts under 10. 56° when you climb in, 59 at 3, 52 by sunset and ~49 at legal end. Pressure 30.32 and steady under high pressure; dry. Picks are stands that want a SW-to-S wind, then favorites and recent reports: #9B, #24, #20A and #17. #15, #30, #9L, #11, #16 and #17A put scent onto their lanes today. Saw something? Tap 🦌 Deer / 🩸 Blood / ✅ Found, tap the map, then 👥 Send to club.",
+ "why": "Cold, clear-ish and light: WSW 2 mph at first light, turning SW 4-5 by 7-8 and SW 6 by 10-11; gusts under 10. 30-31° at first light (feels ~32, frosty), still 31 at 8, 38 by 9, 46 by 10. Pressure 30.28 and rising under high pressure; dry. Picks are stands that want a SW wind, then favorites and recent reports: #9B, #24, #22 and #5. #15, #30, #9L, #11, #17A and #26 put scent onto their lanes today. Saw something? Tap 🦌 Deer / 🩸 Blood / ✅ Found, tap the map, then 👥 Send to club.",
  "legal": [
   [
    "Season",
@@ -30,93 +30,92 @@
   ],
   [
    "Legal light",
-   "Ends 5:33 PM (sunset 5:03)."
+   "Starts 6:41 AM (sunrise 7:11)."
   ]
  ],
  "wind": {
   "from": "SW",
   "fromDeg": 225,
-  "speed": "4-6 mph; gusts under 10",
-  "later": "SW 6 at 1, SW 5 at 2, SSW 4 at 3-4, S 4 at 5, SSE 5 at 6",
-  "note": "Steady light SW early, slowly backing S-SSE as the sun drops. Evening thermals rise, so scent lifts off the low ground as it cools."
+  "speed": "2-6 mph; gusts under 10",
+  "later": "WSW 2 at 5-6, WSW 4 at 7, SW 5 at 8-9, SW 6 at 10-11",
+  "note": "Near calm WSW at first light, so morning thermals (cold air sliding downhill into the creek bottoms) steer scent until ~8. Then a steady light SW."
  },
  "hourly": [
   [
-   "12pm",
-   54,
-   "SW",
-   5,
-   8,
-   0
-  ],
-  [
-   "1pm",
-   56,
-   "SW",
-   6,
-   9,
-   0
-  ],
-  [
-   "2pm",
-   58,
-   "SW",
-   5,
-   9,
-   0
-  ],
-  [
-   "3pm",
-   59,
-   "SSW",
-   4,
-   8,
-   0
-  ],
-  [
-   "4pm",
-   57,
-   "SSW",
-   4,
-   8,
-   0
-  ],
-  [
-   "5pm",
-   52,
-   "S",
-   4,
+   "5am",
+   30,
+   "WSW",
+   2,
    7,
    0
   ],
   [
-   "6pm",
-   49,
-   "SSE",
-   5,
+   "6am",
+   30,
+   "WSW",
+   2,
+   7,
+   0
+  ],
+  [
+   "7am",
+   31,
+   "WSW",
+   4,
    6,
+   0
+  ],
+  [
+   "8am",
+   31,
+   "SW",
+   5,
+   7,
+   0
+  ],
+  [
+   "9am",
+   38,
+   "SW",
+   5,
+   8,
+   0
+  ],
+  [
+   "10am",
+   46,
+   "SW",
+   6,
+   8,
+   0
+  ],
+  [
+   "11am",
+   53,
+   "SW",
+   6,
+   10,
    0
   ]
  ],
  "sitHours": [
-  "1pm",
-  "2pm",
-  "3pm",
-  "4pm",
-  "5pm"
+  "7am",
+  "8am",
+  "9am",
+  "10am"
  ],
  "conditions": [
   [
    "Temp",
-   "56° at 1, 59 at 3, 57 at 4, 52 at sunset, ~49 at legal end"
+   "30-31° at first light (feels ~32), 31 at 8, 38 by 9, 46 by 10, 53 at 11"
   ],
   [
    "Pressure",
-   "30.32 and steady (high overhead)"
+   "30.28 and rising (high overhead)"
   ],
   [
    "Sky",
-   "Sunny, a few clouds late (0-20%)"
+   "Partly cloudy at dawn, then mostly sunny (20-35% cloud)"
   ],
   [
    "Rain",
@@ -124,7 +123,7 @@
   ],
   [
    "Moon",
-   "Waning, just past last quarter, ~40%; rises around midnight, down during the sit"
+   "Waning crescent, ~33%; rises after midnight, high in the south at dawn"
   ],
   [
    "Rut",
@@ -213,9 +212,9 @@
    ],
    "yd": 720,
    "fromRoute": true,
-   "why": "Favorite box; faces SW, and SW/S/W are all its good winds, so scent drifts NE behind the box, off the #9 field. Bullwinkle was on a cam at 9L, and the field's route runs SE edge → NW corner.",
-   "pro": "Wind right the whole sit; long rifle looks across the field at last light.",
-   "con": "Popular since the Bullwinkle clip: have a backup. \"9\" on the door claims 9L too."
+   "why": "Favorite box; faces SW, and SW/S/W are all its good winds, so scent drifts NE behind the box, off the #9 field. Deer enter the field from the SE edge and cross to the NW corner.",
+   "pro": "Wind right all morning; long looks across the field as it gets light.",
+   "con": "Popular: have a backup. \"9\" on the door claims 9L too."
   },
   {
    "id": "24",
@@ -322,9 +321,298 @@
    ],
    "yd": 980,
    "fromRoute": true,
-   "why": "Faces SW; SW/S/W are its good winds, so scent goes NE behind. Does are steady here and the tall-racked 8-pt tended a doe here in November.",
-   "pro": "Feeder at 20 yd; wind fits every hour. Second-rut bucks will check does here.",
-   "con": "Longest walk (~980 yd); go slow in the warm afternoon so you don't sweat."
+   "why": "Faces SW; SW/S/W are its good winds. Does are steady here, and in November the tall-racked 8-pt and his doe crossed the field behind it heading NW in the morning.",
+   "pro": "Feeder at 20 yd; wind in your face the whole sit. Second-rut bucks will check does here.",
+   "con": "Morning deer here have shown up behind the stand (~90 yd); longest walk (~980 yd)."
+  },
+  {
+   "id": "22",
+   "route": [
+    [
+     36.203217,
+     -79.272392
+    ],
+    [
+     36.202957,
+     -79.272338
+    ],
+    [
+     36.202525,
+     -79.271478
+    ],
+    [
+     36.202222,
+     -79.271263
+    ],
+    [
+     36.202188,
+     -79.270543
+    ],
+    [
+     36.202542,
+     -79.270037
+    ],
+    [
+     36.202171,
+     -79.269919
+    ],
+    [
+     36.201704,
+     -79.269704
+    ],
+    [
+     36.20147,
+     -79.268134
+    ],
+    [
+     36.201514,
+     -79.268091
+    ],
+    [
+     36.201963,
+     -79.268091
+    ],
+    [
+     36.202793,
+     -79.267887
+    ],
+    [
+     36.203467,
+     -79.267801
+    ]
+   ],
+   "walk": "Clubhouse → #22 · ~830 yd",
+   "steps": [
+    [
+     36.202828,
+     -79.272285,
+     "1",
+     "Clubhouse: head SE to the #27 corner."
+    ],
+    [
+     36.202222,
+     -79.271263,
+     "2",
+     "#27: turn left (E)."
+    ],
+    [
+     36.202214,
+     -79.2705,
+     "3",
+     "Dark tree line: turn left (N) up to the Penthouse."
+    ],
+    [
+     36.202542,
+     -79.270037,
+     "4",
+     "Penthouse: turn right (SE) toward the #21 field."
+    ],
+    [
+     36.201514,
+     -79.268091,
+     "5",
+     "Past #21, before #19A: turn left (N) along the property line."
+    ],
+    [
+     36.202568,
+     -79.268038,
+     "6",
+     "Keep N past #20A; #22 is where a lane from the S comes in."
+    ]
+   ],
+   "yd": 830,
+   "fromRoute": true,
+   "why": "Faces W over the select cut; SW is a good wind, so scent goes NE toward the property line. Two lanes meet at the stand.",
+   "pro": "Open cut out front, long rifle looks; close to the #24 doe area.",
+   "con": "Blank sits here this season; ~830-yd walk."
+  },
+  {
+   "id": "5",
+   "route": [
+    [
+     36.198592,
+     -79.27422
+    ],
+    [
+     36.198851,
+     -79.274166
+    ],
+    [
+     36.199802,
+     -79.27422
+    ],
+    [
+     36.200234,
+     -79.274231
+    ],
+    [
+     36.200321,
+     -79.274489
+    ],
+    [
+     36.200044,
+     -79.274919
+    ],
+    [
+     36.199845,
+     -79.275295
+    ],
+    [
+     36.199843,
+     -79.275288
+    ]
+   ],
+   "walk": "Parking Pond → #5 · ~330 yd",
+   "steps": [
+    [
+     36.19911,
+     -79.27422,
+     "A",
+     "Parking Pond: walk N up Bobby's driveway."
+    ],
+    [
+     36.200321,
+     -79.274489,
+     "B",
+     "End of the narrow field: turn W."
+    ],
+    [
+     36.200044,
+     -79.274919,
+     "C",
+     "Cross the creek behind #5 (tricky in the dark)."
+    ]
+   ],
+   "yd": 330,
+   "fromRoute": true,
+   "why": "Faces WSW; WSW and SW are good winds here. Unpressured: few sits this season, on the Duke Forest line.",
+   "pro": "Short walk (~330 yd); wind straight in your face.",
+   "con": "Fewer recent reports than the top three (button buck reported)."
+  },
+  {
+   "id": "16",
+   "route": [
+    [
+     36.203217,
+     -79.272392
+    ],
+    [
+     36.202957,
+     -79.272338
+    ],
+    [
+     36.202525,
+     -79.271478
+    ],
+    [
+     36.202222,
+     -79.271263
+    ],
+    [
+     36.202197,
+     -79.270672
+    ],
+    [
+     36.202136,
+     -79.270543
+    ],
+    [
+     36.201012,
+     -79.270457
+    ],
+    [
+     36.200321,
+     -79.270349
+    ],
+    [
+     36.199888,
+     -79.270048
+    ],
+    [
+     36.199664,
+     -79.270156
+    ],
+    [
+     36.199344,
+     -79.27008
+    ],
+    [
+     36.199154,
+     -79.270242
+    ],
+    [
+     36.198912,
+     -79.270532
+    ],
+    [
+     36.198583,
+     -79.27065
+    ],
+    [
+     36.198479,
+     -79.270242
+    ],
+    [
+     36.198367,
+     -79.269973
+    ],
+    [
+     36.198203,
+     -79.269758
+    ],
+    [
+     36.19765,
+     -79.269693
+    ],
+    [
+     36.1972961,
+     -79.2692402
+    ]
+   ],
+   "walk": "Clubhouse → #16 · ~940 yd · 15–18 min",
+   "steps": [
+    [
+     36.202741,
+     -79.271908,
+     "1",
+     "Clubhouse: head SE to the #27 corner."
+    ],
+    [
+     36.202222,
+     -79.271263,
+     "2",
+     "#27: turn left (E)."
+    ],
+    [
+     36.202188,
+     -79.270543,
+     "3",
+     "Where the dark tree line starts: turn right (S) and follow it down to #30."
+    ],
+    [
+     36.199888,
+     -79.270048,
+     "4",
+     "#30: keep S toward #12B."
+    ],
+    [
+     36.198583,
+     -79.27065,
+     "5",
+     "About halfway to #12B: turn left (E) toward #17."
+    ],
+    [
+     36.19765,
+     -79.269693,
+     "6",
+     "Past #17: #16 is the next stand, on your left, facing back over the trail."
+    ]
+   ],
+   "yd": 940,
+   "fromRoute": true,
+   "why": "Faces W; SW is a good wind, so scent goes NE off the #16–#15 trail's south end. Bucks used this trail in November.",
+   "pro": "Clean trail shots (72 yd S, 78 yd N).",
+   "con": "Below the top 4: SW leans scent toward the north end of the trail; long walk (~940 yd); shots out front go through branches."
   },
   {
    "id": "20A",
@@ -795,9 +1083,9 @@
    ],
    "yd": 710,
    "fromRoute": true,
-   "why": "Favorite; faces SE, and S/SE are its good winds. SW early is a crosswind, then the wind swings S-SSE for the last two hours, so scent goes N behind the stand right when deer move. Spike reported here.",
-   "pro": "Wind gets better as the sit goes; last hour is the cleanest.",
-   "con": "SW at 1-2 PM drifts scent NE across the lanes' left side; keep still early."
+   "why": "Favorite; faces SE. SW is a crosswind here, so scent goes NE along the stand's left side.",
+   "pro": "Spike reported here; good rifle lanes.",
+   "con": "Below the top 4: crosswind, not in your face; better on S/SE."
   },
   {
    "id": "17",
@@ -1176,234 +1464,9 @@
    ],
    "yd": 590,
    "fromRoute": true,
-   "why": "Faces S; S/SE/E are its good winds. The S-SSE wind at sunset puts scent N behind the stand. Does reported near here.",
-   "pro": "Shorter walk (~590 yd) from the Parking Pond; wind best at prime time.",
-   "con": "SW early leans scent NE; quieter stand with fewer reports this month."
-  },
-  {
-   "id": "5",
-   "route": [
-    [
-     36.198592,
-     -79.27422
-    ],
-    [
-     36.198851,
-     -79.274166
-    ],
-    [
-     36.199802,
-     -79.27422
-    ],
-    [
-     36.200234,
-     -79.274231
-    ],
-    [
-     36.200321,
-     -79.274489
-    ],
-    [
-     36.200044,
-     -79.274919
-    ],
-    [
-     36.199845,
-     -79.275295
-    ],
-    [
-     36.199843,
-     -79.275288
-    ]
-   ],
-   "walk": "Parking Pond → #5 · ~330 yd",
-   "steps": [
-    [
-     36.19911,
-     -79.27422,
-     "A",
-     "Parking Pond: walk N up Bobby's driveway."
-    ],
-    [
-     36.200321,
-     -79.274489,
-     "B",
-     "End of the narrow field: turn W."
-    ],
-    [
-     36.200044,
-     -79.274919,
-     "C",
-     "Cross the creek behind #5 (tricky in the dark)."
-    ]
-   ],
-   "yd": 330,
-   "fromRoute": true,
-   "why": "Faces WSW; SW is a good wind early. Unpressured: nobody has sat it this season.",
-   "pro": "Short walk (~330 yd), fresh ground on the Duke Forest line.",
-   "con": "Below the top 4: the wind turns S-SSE by sunset, which pushes scent N along the stand's side; SE is a bad wind here."
-  },
-  {
-   "id": "22",
-   "route": [
-    [
-     36.203217,
-     -79.272392
-    ],
-    [
-     36.202957,
-     -79.272338
-    ],
-    [
-     36.202525,
-     -79.271478
-    ],
-    [
-     36.202222,
-     -79.271263
-    ],
-    [
-     36.202188,
-     -79.270543
-    ],
-    [
-     36.202542,
-     -79.270037
-    ],
-    [
-     36.202171,
-     -79.269919
-    ],
-    [
-     36.201704,
-     -79.269704
-    ],
-    [
-     36.20147,
-     -79.268134
-    ],
-    [
-     36.201514,
-     -79.268091
-    ],
-    [
-     36.201963,
-     -79.268091
-    ],
-    [
-     36.202793,
-     -79.267887
-    ],
-    [
-     36.203467,
-     -79.267801
-    ]
-   ],
-   "walk": "Clubhouse → #22 · ~830 yd",
-   "steps": [
-    [
-     36.202828,
-     -79.272285,
-     "1",
-     "Clubhouse: head SE to the #27 corner."
-    ],
-    [
-     36.202222,
-     -79.271263,
-     "2",
-     "#27: turn left (E)."
-    ],
-    [
-     36.202214,
-     -79.2705,
-     "3",
-     "Dark tree line: turn left (N) up to the Penthouse."
-    ],
-    [
-     36.202542,
-     -79.270037,
-     "4",
-     "Penthouse: turn right (SE) toward the #21 field."
-    ],
-    [
-     36.201514,
-     -79.268091,
-     "5",
-     "Past #21, before #19A: turn left (N) along the property line."
-    ],
-    [
-     36.202568,
-     -79.268038,
-     "6",
-     "Keep N past #20A; #22 is where a lane from the S comes in."
-    ]
-   ],
-   "yd": 830,
-   "fromRoute": true,
-   "why": "Faces W over the select cut; SW is a good wind, scent goes NE toward the property line.",
-   "pro": "Open cut out front, two lanes meet at the stand.",
-   "con": "Below the top 4: S-SSE late is a crosswind; blank sits here this season; ~830-yd walk."
-  },
-  {
-   "id": "26",
-   "route": [
-    [
-     36.203217,
-     -79.272392
-    ],
-    [
-     36.20345,
-     -79.272446
-    ],
-    [
-     36.20345,
-     -79.272446
-    ],
-    [
-     36.203692,
-     -79.272285
-    ],
-    [
-     36.203995,
-     -79.272177
-    ],
-    [
-     36.204254,
-     -79.271962
-    ],
-    [
-     36.204427,
-     -79.271586
-    ],
-    [
-     36.20447,
-     -79.271209
-    ],
-    [
-     36.204366,
-     -79.27093
-    ]
-   ],
-   "walk": "Clubhouse → #26 · ~250 yd",
-   "steps": [
-    [
-     36.203822,
-     -79.272231,
-     "1",
-     "Back (E side) of the clubhouse: follow the trail N around the top of the #26 field."
-    ],
-    [
-     36.204453,
-     -79.271102,
-     "2",
-     "#26: come in from the W, behind the stand."
-    ]
-   ],
-   "yd": 250,
-   "fromRoute": true,
-   "why": "Faces E over the field; SE late is a good wind and S is a crosswind.",
-   "pro": "Short walk (~250 yd) from the clubhouse.",
-   "con": "Below the top 4: SW early drifts scent NE across the field's left side."
+   "why": "Faces S; SW is a quartering wind, scent goes NE behind-left. Doe reported near here.",
+   "pro": "Shorter walk (~590 yd) from the Parking Pond.",
+   "con": "Below the top 4: W is a bad wind here and the dawn WSW is close to it."
   }
  ],
  "taken": [],
@@ -3112,7 +3175,7 @@
   "wake": "",
   "inStand": "",
   "leave": "",
-  "note": "Thu AM: light SSW-SW 5, ~30-35° at first light, partly cloudy, dry. SW-wind picks: #9B, #24, #5, #22."
+  "note": "Thu PM: SW 6-7 (gusts ~12-14), 57-62° and mostly cloudy, dry. SW-wind picks: #9B, #24, #22, #5."
  },
  "parking": [
   36.198592,
@@ -3190,7 +3253,7 @@
    ],
    "yd": 720,
    "fromRoute": true,
-   "why": "Faces NW; S/SE are its bad winds and push scent straight up the cut toward the feeder lane. Bullwinkle's evening spot, but save it for a NW/W wind.",
+   "why": "Faces NW; SW pushes scent NE toward the road to #16 where the does went in November. Save it for a NW/W wind.",
    "tag": "Wrong wind"
   },
   {
@@ -3256,7 +3319,7 @@
    ],
    "yd": 540,
    "fromRoute": true,
-   "why": "S and SE are bad winds here: scent goes N over the twin pond crossing in front.",
+   "why": "SW drifts scent NE over the twin pond crossing out front; #30 wants W/NW.",
    "tag": "Wrong wind"
   },
   {
@@ -3332,7 +3395,7 @@
    ],
    "yd": 810,
    "fromRoute": true,
-   "why": "Faces NE; SW/S/W blow scent straight onto the #9 field. Take 9B for the field.",
+   "why": "Faces NE; SW blows scent straight onto the #9 field. Take 9B for the field.",
    "tag": "Wrong wind"
   },
   {
@@ -3746,131 +3809,7 @@
    ],
    "yd": 630,
    "fromRoute": true,
-   "why": "Faces E; SW blows scent across the clearing you're watching.",
-   "tag": "Wrong wind"
-  },
-  {
-   "id": "16",
-   "route": [
-    [
-     36.203217,
-     -79.272392
-    ],
-    [
-     36.202957,
-     -79.272338
-    ],
-    [
-     36.202525,
-     -79.271478
-    ],
-    [
-     36.202222,
-     -79.271263
-    ],
-    [
-     36.202197,
-     -79.270672
-    ],
-    [
-     36.202136,
-     -79.270543
-    ],
-    [
-     36.201012,
-     -79.270457
-    ],
-    [
-     36.200321,
-     -79.270349
-    ],
-    [
-     36.199888,
-     -79.270048
-    ],
-    [
-     36.199664,
-     -79.270156
-    ],
-    [
-     36.199344,
-     -79.27008
-    ],
-    [
-     36.199154,
-     -79.270242
-    ],
-    [
-     36.198912,
-     -79.270532
-    ],
-    [
-     36.198583,
-     -79.27065
-    ],
-    [
-     36.198479,
-     -79.270242
-    ],
-    [
-     36.198367,
-     -79.269973
-    ],
-    [
-     36.198203,
-     -79.269758
-    ],
-    [
-     36.19765,
-     -79.269693
-    ],
-    [
-     36.1972961,
-     -79.2692402
-    ]
-   ],
-   "walk": "Clubhouse → #16 · ~940 yd · 15–18 min",
-   "steps": [
-    [
-     36.202741,
-     -79.271908,
-     "1",
-     "Clubhouse: head SE to the #27 corner."
-    ],
-    [
-     36.202222,
-     -79.271263,
-     "2",
-     "#27: turn left (E)."
-    ],
-    [
-     36.202188,
-     -79.270543,
-     "3",
-     "Where the dark tree line starts: turn right (S) and follow it down to #30."
-    ],
-    [
-     36.199888,
-     -79.270048,
-     "4",
-     "#30: keep S toward #12B."
-    ],
-    [
-     36.198583,
-     -79.27065,
-     "5",
-     "About halfway to #12B: turn left (E) toward #17."
-    ],
-    [
-     36.19765,
-     -79.269693,
-     "6",
-     "Past #17: #16 is the next stand, on your left, facing back over the trail."
-    ]
-   ],
-   "yd": 940,
-   "fromRoute": true,
-   "why": "S wind late pushes scent N up the #16–#15 trail the bucks use.",
+   "why": "Faces E; SW is a bad wind and blows scent across the clearing you're watching.",
    "tag": "Wrong wind"
   },
   {
@@ -4234,7 +4173,67 @@
    ],
    "yd": 600,
    "fromRoute": true,
-   "why": "Deer come from behind (E); SW-S carries scent toward them.",
+   "why": "SW is a bad wind: deer come from behind (E) and scent goes to them.",
+   "tag": "Wrong wind"
+  },
+  {
+   "id": "26",
+   "route": [
+    [
+     36.203217,
+     -79.272392
+    ],
+    [
+     36.20345,
+     -79.272446
+    ],
+    [
+     36.20345,
+     -79.272446
+    ],
+    [
+     36.203692,
+     -79.272285
+    ],
+    [
+     36.203995,
+     -79.272177
+    ],
+    [
+     36.204254,
+     -79.271962
+    ],
+    [
+     36.204427,
+     -79.271586
+    ],
+    [
+     36.20447,
+     -79.271209
+    ],
+    [
+     36.204366,
+     -79.27093
+    ]
+   ],
+   "walk": "Clubhouse → #26 · ~250 yd",
+   "steps": [
+    [
+     36.203822,
+     -79.272231,
+     "1",
+     "Back (E side) of the clubhouse: follow the trail N around the top of the #26 field."
+    ],
+    [
+     36.204453,
+     -79.271102,
+     "2",
+     "#26: come in from the W, behind the stand."
+    ]
+   ],
+   "yd": 250,
+   "fromRoute": true,
+   "why": "Faces E over the field; WSW-SW drifts scent NE across the field it watches.",
    "tag": "Wrong wind"
   }
  ],
@@ -4267,91 +4266,92 @@
   "W": "the #19A cutoff"
  },
  "wx": {
-  "src": "AccuWeather Mebane, 9:38 AM Wed",
-  "headline": "Mild and sunny: 56-59° most of the sit, cooling to 52 at sunset. Light SW wind backing S-SSE by dark. Dry.",
-  "sky": "Sunny, a few clouds late",
+  "src": "AccuWeather Mebane, 4:16 AM Thu",
+  "headline": "Cold, frosty start: 30-31° at first light (feels ~32), slow to warm until 8, then 46 by 10. Near-calm WSW at dawn, steady light SW 5-6 after 8. Dry.",
+  "sky": "Partly cloudy at dawn, then mostly sunny",
   "rain": "Dry (0%)",
   "hours": [
    [
-    "12pm",
-    54,
-    "SW",
-    5,
-    8,
-    0
-   ],
-   [
-    "1pm",
-    56,
-    "SW",
-    6,
-    9,
-    0
-   ],
-   [
-    "2pm",
-    58,
-    "SW",
-    5,
-    9,
-    0
-   ],
-   [
-    "3pm",
-    59,
-    "SSW",
-    4,
-    8,
-    0
-   ],
-   [
-    "4pm",
-    57,
-    "SSW",
-    4,
-    8,
-    0
-   ],
-   [
-    "5pm",
-    52,
-    "S",
-    4,
+    "5am",
+    30,
+    "WSW",
+    2,
     7,
     0
    ],
    [
-    "6pm",
-    49,
-    "SSE",
-    5,
+    "6am",
+    30,
+    "WSW",
+    2,
+    7,
+    0
+   ],
+   [
+    "7am",
+    31,
+    "WSW",
+    4,
     6,
+    0
+   ],
+   [
+    "8am",
+    31,
+    "SW",
+    5,
+    7,
+    0
+   ],
+   [
+    "9am",
+    38,
+    "SW",
+    5,
+    8,
+    0
+   ],
+   [
+    "10am",
+    46,
+    "SW",
+    6,
+    8,
+    0
+   ],
+   [
+    "11am",
+    53,
+    "SW",
+    6,
+    10,
     0
    ]
   ],
   "marks": {
-   "5pm": "5:03 sunset · 5:33 legal end"
+   "6am": "6:41 legal",
+   "7am": "7:11 sunrise"
   },
   "notes": [
    [
-    "Warmest",
-    "59° at 3 PM"
+    "Coldest",
+    "30° at 5-6 AM (feels ~32)"
    ],
    [
-    "Coolest",
-    "~49° by legal end"
+    "Warmest",
+    "53° at 11 AM"
    ],
    [
     "Scent",
-    "Drifts NE early, then N by sunset"
+    "Drifts ENE at first light, then NE"
    ],
    [
     "Pressure",
-    "30.32 and steady (high pressure)"
+    "30.28 and rising (high pressure)"
    ],
    [
     "Moon",
-    "Waning, ~40%; not up during the sit"
+    "Waning crescent, ~33%; high in the south at dawn"
    ],
    [
     "Rut",
@@ -4376,5 +4376,5 @@
   36.1979,
   -79.27529
  ],
- "altLabel": "Thursday morning option"
+ "altLabel": "Thursday evening option"
 }
