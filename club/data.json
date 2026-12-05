@@ -3,7 +3,7 @@
  "title": "Saturday, Dec 5",
  "sit": "Morning",
  "weapon": "Gun season: rifle, muzzleloader, shotgun or bow",
- "updated": "Fri Dec 4, 7:15 PM (for Sat AM) · AccuWeather Mebane · tap any stand for route + reasons",
+ "updated": "Sat Dec 5, 4:20 AM · AccuWeather Mebane · tap any stand for route + reasons",
  "hero": {
   "legalStart": "6:43 AM",
   "sunrise": "7:13 AM",
@@ -14,7 +14,7 @@
   "leave": "",
   "inStand": ""
  },
- "why": "Warm and damp: showers and maybe a thunderstorm 4-6 AM, clearing by first light. Light SW 6 at first light, WSW 6 (gusts ~14) through 9, W 6 by 10-11. 62° at first light, 63 at 8, 65 at 9, 71 by 11 (high ~75). Pressure ~30.2, rising slightly as the rain moves out. Picks are stands that want a SW-to-W wind, then favorites and recent reports: #9B, #24, #16 and #5. #26, #17, #17A, #11, #9L and #20A put scent onto their lanes today. Other stands that fit the wind: #2, #19B, #34. Saw something? Tap 🦌 Deer / 🩸 Blood / ✅ Found, tap the map, then 👥 Send to club.",
+ "why": "Warm, foggy and damp: the overnight storms are done by first light, but a Dense Fog Advisory runs until 11 AM (visibility ~1/2 mile, less in the bottoms). WSW 6 (gusts ~14) through 8, W 7 by 9-10 (gusts ~17-18), W 8 by 11. 58-59° at first light and 8, 62 at 9, 64 at 10, 68 by 11 (high ~74). Pressure 30.10 and steady. Picks are stands that want a SW-to-W wind, then favorites and recent reports: #9B, #24, #16 and #5. Fog will shorten the long looks early, so be sure of your target and what's past it. #26, #17, #17A, #11, #9L and #20A put scent onto their lanes today. Other stands that fit the wind: #2, #19B, #34. Saw something? Tap 🦌 Deer / 🩸 Blood / ✅ Found, tap the map, then 👥 Send to club.",
  "legal": [
   [
    "Season",
@@ -36,30 +36,30 @@
  "wind": {
   "from": "WSW",
   "fromDeg": 248,
-  "speed": "6 mph; gusts ~14-18",
-  "later": "SW 6 at 5-6, WSW 6 at 7-9, W 6 at 10-11",
-  "note": "Steady light breeze swinging SW to W behind the overnight rain. Wet ground and leaves hold scent down and make for a quiet walk."
+  "speed": "6-7 mph; gusts ~14-18",
+  "later": "WSW 6 at 6-8, W 7 at 9-10, W 8 at 11",
+  "note": "Light steady breeze swinging WSW to W. Wet leaves make for a quiet walk; fog and damp air hold scent low."
  },
  "hourly": [
   [
    "5am",
    62,
    "SW",
-   7,
+   6,
    15,
    0
   ],
   [
    "6am",
    62,
-   "SW",
+   "WSW",
    6,
    14,
    0
   ],
   [
    "7am",
-   62,
+   58,
    "WSW",
    6,
    14,
@@ -67,33 +67,33 @@
   ],
   [
    "8am",
-   63,
-   "WSW",
-   6,
-   14,
-   0
-  ],
-  [
-   "9am",
-   65,
+   59,
    "WSW",
    6,
    15,
    0
   ],
   [
-   "10am",
-   66,
+   "9am",
+   62,
    "W",
-   6,
-   16,
+   7,
+   17,
+   0
+  ],
+  [
+   "10am",
+   64,
+   "W",
+   7,
+   18,
    0
   ],
   [
    "11am",
-   71,
+   68,
    "W",
-   6,
+   8,
    18,
    0
   ]
@@ -107,19 +107,19 @@
  "conditions": [
   [
    "Temp",
-   "62° at first light, 63 at 8, 65 at 9, 66 at 10, 71 at 11; high ~75"
+   "58° at first light, 59 at 8, 62 at 9, 64 at 10, 68 at 11; high ~74"
   ],
   [
    "Pressure",
-   "~30.2, rising slightly as the rain clears"
+   "30.10 in, steady"
   ],
   [
    "Sky",
-   "Cloudy at dawn, breaking up to partly sunny by 11"
+   "Dense fog (advisory until 11 AM), lifting late morning; sunny by 1"
   ],
   [
    "Rain",
-   "Showers, maybe a thunderstorm, 4-6 AM (55-75%); dry after ~7"
+   "0.2 in overnight; dry for the sit"
   ],
   [
    "Moon",
@@ -2463,7 +2463,7 @@
   "wake": "",
   "inStand": "",
   "leave": "",
-  "note": "Sat PM: W 6 (gusts ~18), very warm (mid 70s), partly sunny, dry. W-wind picks: #30, #15, #16, #22."
+  "note": "Sat PM: WNW turning NW 5-7 (gusts ~13-15), very warm (low 70s), sunny then clouds, dry. Picks: #30, #15, #16, #22."
  },
  "parking": [
   36.198592,
@@ -4266,30 +4266,30 @@
   "W": "the #19A cutoff"
  },
  "wx": {
-  "src": "AccuWeather Mebane + NWS hourly, 7:05 PM Fri",
-  "headline": "Very warm and damp: 62° at first light, 71 by 11. Showers or a storm 4-6 AM, drying out by first light. Light SW 6 turning W by 10 (gusts ~14-18).",
-  "sky": "Cloudy, breaking up late",
-  "rain": "Showers/storm 4-6 AM, then dry",
+  "src": "AccuWeather Mebane hourly + current, 4:15 AM Sat",
+  "headline": "Warm and foggy: 58° at first light, 64 by 10. Rain is over; dense fog until ~11. WSW 6 turning W 7 by 9 (gusts ~14-18).",
+  "sky": "Dense fog, lifting late morning",
+  "rain": "Done by first light (0.2 in overnight); dry sit",
   "hours": [
    [
     "5am",
     62,
     "SW",
-    7,
+    6,
     15,
     0
    ],
    [
     "6am",
     62,
-    "SW",
+    "WSW",
     6,
     14,
     0
    ],
    [
     "7am",
-    62,
+    58,
     "WSW",
     6,
     14,
@@ -4297,33 +4297,33 @@
    ],
    [
     "8am",
-    63,
-    "WSW",
-    6,
-    14,
-    0
-   ],
-   [
-    "9am",
-    65,
+    59,
     "WSW",
     6,
     15,
     0
    ],
    [
-    "10am",
-    66,
+    "9am",
+    62,
     "W",
-    6,
-    16,
+    7,
+    17,
+    0
+   ],
+   [
+    "10am",
+    64,
+    "W",
+    7,
+    18,
     0
    ],
    [
     "11am",
-    71,
+    68,
     "W",
-    6,
+    8,
     18,
     0
    ]
@@ -4335,19 +4335,19 @@
   "notes": [
    [
     "Coolest",
-    "62° at first light"
+    "58° at 7 AM (feels ~55, damp)"
    ],
    [
     "Warmest",
-    "71° at 11 AM (high ~75)"
+    "68° at 11 AM (high ~74)"
    ],
    [
     "Scent",
-    "Drifts NE early, then E after 10"
+    "Drifts ENE early, then E after 9"
    ],
    [
     "Pressure",
-    "~30.2, rising slightly behind the rain"
+    "30.10 in, steady after the rain"
    ],
    [
     "Moon",
@@ -4355,7 +4355,7 @@
    ],
    [
     "Rut",
-    "Post-peak; second rut"
+    "Post-peak; second rut (early-mid Dec)"
    ]
   ]
  },
