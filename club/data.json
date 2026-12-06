@@ -1,20 +1,20 @@
 {
  "date": "2026-12-06",
  "title": "Sunday, Dec 6",
- "sit": "Morning",
+ "sit": "Evening",
  "weapon": "Gun season: rifle, muzzleloader, shotgun or bow",
- "updated": "Sun Dec 6, 4:20 AM · AccuWeather Mebane · tap any stand for route + reasons",
+ "updated": "Sun Dec 6, 9:45 AM · AccuWeather Mebane · tap any stand for route + reasons",
  "hero": {
   "legalStart": "6:44 AM",
   "sunrise": "7:14 AM",
-  "sitEnd": "9:30 AM",
+  "sitEnd": "5:32 PM",
   "sunset": "5:02 PM",
   "legalEnd": "5:32 PM",
   "wake": "",
   "leave": "",
   "inStand": ""
  },
- "why": "Dense fog until about 10 AM (advisory) and mild: 51° at legal light, 49-50 at sunrise, 53 by 9. Light E wind 5 (gusts ~9) turning ESE 6 by 8 and SE 6 by 10. Pressure 30.07 and falling ahead of rain and storms tonight. Picks are stands that want an E-to-SE wind, then favorites and recent reports: #20A, #11, #17 and #26. Fog keeps shots short early, so closer-range stands rank up. Sunday: no firearms 9:30 AM-12:30 PM. #15, #30, #16, #22, #5 and #24 put scent onto their lanes today. Other stands that fit the wind: #10, #12A, #13, #21, #19D. Saw something? Tap 🦌 Deer / 🩸 Blood / ✅ Found, tap the map, then 👥 Send to club.",
+ "why": "Warm and breezy: 65-67° early, 63 at sunset, cloudy. Steady SSE 7-9 mph with gusts 17-20 all sit. Pressure 30.07 and falling ahead of storms after dark, which often gets deer up before the front. Picks are stands that want an S-to-SE wind, then favorites and recent reports: #20A, #17, #9B and #24. Sunday: firearms are legal again from 12:30 PM. #15, #30, #9L, #16 and #5 put scent onto their lanes today. Saw something? Tap 🦌 Deer / 🩸 Blood / ✅ Found, tap the map, then 👥 Send to club.",
  "legal": [
   [
    "Season",
@@ -22,7 +22,7 @@
   ],
   [
    "Sunday",
-   "No firearm deer hunting 9:30 AM-12:30 PM (bow is fine). Unload by 9:30."
+   "No firearm deer hunting until 12:30 PM (bow is fine)."
   ],
   [
    "Antlerless",
@@ -34,79 +34,97 @@
   ],
   [
    "Legal light",
-   "6:44 AM (sunrise 7:14)."
+   "Ends 5:32 PM (sunset 5:02)."
   ]
  ],
  "wind": {
-  "from": "E",
-  "fromDeg": 90,
-  "speed": "5-6 mph; gusts ~8-9",
-  "later": "E 5 at 6-7, ESE 6 at 8-9, SE 6 by 10",
-  "note": "Light E wind backing to ESE, then SE late morning. Scent drifts W, then NW. Fog and damp air hold scent low."
+  "from": "SSE",
+  "fromDeg": 158,
+  "speed": "7-9 mph; gusts 17-20",
+  "later": "SSE 9 at 1-2, SSE 7-8 at 3-5, gusts ~20 near sunset",
+  "note": "Steady SSE all sit, breezy. Scent goes NNW. Evening thermals rise, so scent lifts off the low ground late."
  },
  "hourly": [
   [
-   "6am",
-   51,
-   "E",
-   5,
-   9,
-   0
-  ],
-  [
-   "7am",
-   49,
-   "E",
-   5,
+   "12pm",
+   63,
+   "SSE",
    8,
+   15,
    0
   ],
   [
-   "8am",
-   50,
-   "ESE",
-   6,
+   "1pm",
+   65,
+   "SSE",
+   9,
+   17,
+   0
+  ],
+  [
+   "2pm",
+   67,
+   "SSE",
+   9,
+   17,
+   0
+  ],
+  [
+   "3pm",
+   66,
+   "SSE",
+   8,
+   17,
+   0
+  ],
+  [
+   "4pm",
+   65,
+   "SSE",
    7,
+   17,
    0
   ],
   [
-   "9am",
-   53,
-   "ESE",
-   6,
+   "5pm",
+   63,
+   "SSE",
    8,
+   20,
    0
   ],
   [
-   "10am",
-   57,
-   "SE",
-   6,
+   "6pm",
+   62,
+   "SSE",
    9,
+   21,
    0
   ]
  ],
  "sitHours": [
-  "7am",
-  "8am",
-  "9am"
+  "1pm",
+  "2pm",
+  "3pm",
+  "4pm",
+  "5pm"
  ],
  "conditions": [
   [
    "Temp",
-   "51° at legal light, 49 at 7, 50 at 8, 53 at 9 (high ~67)"
+   "65° at 1 PM, 67 at 2, 65 at 4, 63 at sunset"
   ],
   [
    "Pressure",
-   "30.07, falling"
+   "30.07, falling ahead of tonight's front"
   ],
   [
    "Sky",
-   "Dense fog until ~10 AM, then cloudy"
+   "Cloudy (fog gone by midday)"
   ],
   [
    "Rain",
-   "Dry for the sit; rain and storms tonight (~1 in)"
+   "Dry for the sit (under 10%); rain and storms after dark (~1 in)"
   ],
   [
    "Moon",
@@ -128,7 +146,7 @@
   "summary": ""
  },
  "checklist": [],
- "windTowardDeg": 270,
+ "windTowardDeg": 338,
  "club": [
   36.203217,
   -79.272392
@@ -603,9 +621,568 @@
    ],
    "yd": 710,
    "fromRoute": true,
-   "why": "Favorite; faces SE, so today's E→SE wind is in your face and scent goes W-NW behind the stand. Spike reported here.",
-   "pro": "Wind stays right all morning as it backs from E to SE.",
-   "con": "~710-yd walk in thick fog; know who's in #21 (~150 yd S)."
+   "why": "Favorite; faces SE, so the SSE wind is in your face and scent goes NNW behind the stand. Spike reported here.",
+   "pro": "Wind holds SSE all afternoon, right for this stand.",
+   "con": "~710-yd walk; know who's in #21 (~150 yd S; Bob took a doe there)."
+  },
+  {
+   "id": "17",
+   "route": [
+    [
+     36.198592,
+     -79.27422
+    ],
+    [
+     36.198549,
+     -79.274177
+    ],
+    [
+     36.198514,
+     -79.274134
+    ],
+    [
+     36.198471,
+     -79.274091
+    ],
+    [
+     36.198436,
+     -79.274037
+    ],
+    [
+     36.198393,
+     -79.273994
+    ],
+    [
+     36.19835,
+     -79.273951
+    ],
+    [
+     36.198315,
+     -79.273908
+    ],
+    [
+     36.198272,
+     -79.273865
+    ],
+    [
+     36.198237,
+     -79.273811
+    ],
+    [
+     36.198194,
+     -79.273768
+    ],
+    [
+     36.19816,
+     -79.273725
+    ],
+    [
+     36.198116,
+     -79.273682
+    ],
+    [
+     36.198082,
+     -79.273629
+    ],
+    [
+     36.198056,
+     -79.273575
+    ],
+    [
+     36.198021,
+     -79.273521
+    ],
+    [
+     36.197987,
+     -79.273467
+    ],
+    [
+     36.197952,
+     -79.273414
+    ],
+    [
+     36.197918,
+     -79.27336
+    ],
+    [
+     36.197892,
+     -79.273306
+    ],
+    [
+     36.197857,
+     -79.273252
+    ],
+    [
+     36.197822,
+     -79.273199
+    ],
+    [
+     36.197788,
+     -79.273145
+    ],
+    [
+     36.197753,
+     -79.273091
+    ],
+    [
+     36.197719,
+     -79.273037
+    ],
+    [
+     36.197684,
+     -79.272984
+    ],
+    [
+     36.19765,
+     -79.27293
+    ],
+    [
+     36.197615,
+     -79.272876
+    ],
+    [
+     36.19758,
+     -79.272822
+    ],
+    [
+     36.197572,
+     -79.272758
+    ],
+    [
+     36.197572,
+     -79.272693
+    ],
+    [
+     36.197572,
+     -79.272618
+    ],
+    [
+     36.197563,
+     -79.272553
+    ],
+    [
+     36.197554,
+     -79.272489
+    ],
+    [
+     36.197554,
+     -79.272414
+    ],
+    [
+     36.197554,
+     -79.272349
+    ],
+    [
+     36.197546,
+     -79.272285
+    ],
+    [
+     36.197546,
+     -79.27222
+    ],
+    [
+     36.197537,
+     -79.272156
+    ],
+    [
+     36.197537,
+     -79.27208
+    ],
+    [
+     36.197537,
+     -79.272016
+    ],
+    [
+     36.197537,
+     -79.271951
+    ],
+    [
+     36.197537,
+     -79.271876
+    ],
+    [
+     36.197529,
+     -79.271812
+    ],
+    [
+     36.197529,
+     -79.271747
+    ],
+    [
+     36.197563,
+     -79.271704
+    ],
+    [
+     36.197606,
+     -79.271661
+    ],
+    [
+     36.197641,
+     -79.271607
+    ],
+    [
+     36.197675,
+     -79.271564
+    ],
+    [
+     36.19771,
+     -79.2715
+    ],
+    [
+     36.197745,
+     -79.271446
+    ],
+    [
+     36.197779,
+     -79.271381
+    ],
+    [
+     36.197814,
+     -79.271317
+    ],
+    [
+     36.197848,
+     -79.271263
+    ],
+    [
+     36.197892,
+     -79.271209
+    ],
+    [
+     36.197926,
+     -79.271156
+    ],
+    [
+     36.197961,
+     -79.271102
+    ],
+    [
+     36.197995,
+     -79.271048
+    ],
+    [
+     36.198039,
+     -79.270994
+    ],
+    [
+     36.198073,
+     -79.270941
+    ],
+    [
+     36.198125,
+     -79.270908
+    ],
+    [
+     36.198185,
+     -79.270876
+    ],
+    [
+     36.198237,
+     -79.270844
+    ],
+    [
+     36.198289,
+     -79.270822
+    ],
+    [
+     36.19835,
+     -79.27079
+    ],
+    [
+     36.198402,
+     -79.270758
+    ],
+    [
+     36.198453,
+     -79.270736
+    ],
+    [
+     36.198505,
+     -79.270704
+    ],
+    [
+     36.198566,
+     -79.270672
+    ],
+    [
+     36.198566,
+     -79.270586
+    ],
+    [
+     36.198549,
+     -79.270511
+    ],
+    [
+     36.198531,
+     -79.270446
+    ],
+    [
+     36.198514,
+     -79.270382
+    ],
+    [
+     36.198497,
+     -79.270306
+    ],
+    [
+     36.198479,
+     -79.270242
+    ],
+    [
+     36.198453,
+     -79.270177
+    ],
+    [
+     36.198419,
+     -79.270113
+    ],
+    [
+     36.198393,
+     -79.270037
+    ],
+    [
+     36.198367,
+     -79.269973
+    ],
+    [
+     36.198324,
+     -79.269919
+    ],
+    [
+     36.198281,
+     -79.269865
+    ],
+    [
+     36.198246,
+     -79.269812
+    ],
+    [
+     36.198203,
+     -79.269758
+    ],
+    [
+     36.198151,
+     -79.269747
+    ],
+    [
+     36.19809,
+     -79.269747
+    ],
+    [
+     36.19805,
+     -79.269861
+    ]
+   ],
+   "walk": "Parking Pond → #17 · ~590 yd",
+   "steps": [
+    [
+     36.198358,
+     -79.273951,
+     "A",
+     "Parking Pond: head SE toward #12A."
+    ],
+    [
+     36.197572,
+     -79.272758,
+     "B",
+     "Just before #12A: turn left (E) past #12B."
+    ],
+    [
+     36.198566,
+     -79.270586,
+     "C",
+     "About halfway to #30: turn right (E) toward #17."
+    ],
+    [
+     36.198246,
+     -79.269865,
+     "D",
+     "#17 is just off the trail in the woods."
+    ]
+   ],
+   "yd": 590,
+   "fromRoute": true,
+   "why": "Faces S; S and SE are its best winds, so scent goes NNW behind the stand. Doe reported here.",
+   "pro": "Wind is dead right all sit.",
+   "con": "Fewer recent reports than #20A; #17A is only ~70 yd away, so take one or the other."
+  },
+  {
+   "id": "9B",
+   "route": [
+    [
+     36.198592,
+     -79.27422
+    ],
+    [
+     36.198116,
+     -79.273682
+    ],
+    [
+     36.19758,
+     -79.272822
+    ],
+    [
+     36.197416,
+     -79.27293
+    ],
+    [
+     36.197252,
+     -79.273113
+    ],
+    [
+     36.195739,
+     -79.274113
+    ],
+    [
+     36.195307,
+     -79.275725
+    ],
+    [
+     36.195722,
+     -79.276639
+    ]
+   ],
+   "walk": "Parking Pond → #9B · ~720 yd",
+   "steps": [
+    [
+     36.198358,
+     -79.273951,
+     "A",
+     "Parking Pond: head SE toward #12A."
+    ],
+    [
+     36.197295,
+     -79.27308,
+     "B",
+     "#12A: bear SW past the Refuge Pond."
+    ],
+    [
+     36.195739,
+     -79.274113,
+     "C",
+     "Crossroads by the Refuge blind: turn right (W) past #10."
+    ],
+    [
+     36.19535,
+     -79.276048,
+     "D",
+     "#9 field: the box is in the NW part between two trees."
+    ]
+   ],
+   "yd": 720,
+   "fromRoute": true,
+   "why": "Favorite box over the #9 field; faces SW and S is a good wind, so scent drifts NNW behind. Bullwinkle was on Joe's cam at 9L in late Nov.",
+   "pro": "Long rifle looks across the field at last light, when deer step out.",
+   "con": "Gusts near 20 rock a box less than a ladder, but the SSE quarters from your left; ~720-yd walk."
+  },
+  {
+   "id": "24",
+   "route": [
+    [
+     36.203217,
+     -79.272392
+    ],
+    [
+     36.202957,
+     -79.272338
+    ],
+    [
+     36.202525,
+     -79.271478
+    ],
+    [
+     36.202222,
+     -79.271263
+    ],
+    [
+     36.202188,
+     -79.270543
+    ],
+    [
+     36.202542,
+     -79.270037
+    ],
+    [
+     36.202171,
+     -79.269919
+    ],
+    [
+     36.201704,
+     -79.269704
+    ],
+    [
+     36.20147,
+     -79.268134
+    ],
+    [
+     36.201514,
+     -79.268091
+    ],
+    [
+     36.201963,
+     -79.268091
+    ],
+    [
+     36.202793,
+     -79.267887
+    ],
+    [
+     36.203467,
+     -79.267801
+    ],
+    [
+     36.204124,
+     -79.268038
+    ],
+    [
+     36.2046,
+     -79.268306
+    ]
+   ],
+   "walk": "Clubhouse → #24 · ~980 yd",
+   "steps": [
+    [
+     36.202828,
+     -79.272285,
+     "1",
+     "Clubhouse: head SE to the #27 corner."
+    ],
+    [
+     36.202222,
+     -79.271263,
+     "2",
+     "#27: turn left (E)."
+    ],
+    [
+     36.202214,
+     -79.2705,
+     "3",
+     "Dark tree line: turn left (N) up to the Penthouse."
+    ],
+    [
+     36.202542,
+     -79.270037,
+     "4",
+     "Penthouse: turn right (SE) toward the #21 field."
+    ],
+    [
+     36.201514,
+     -79.268091,
+     "5",
+     "Past #21, before #19A: turn left (N) along the property line."
+    ],
+    [
+     36.201963,
+     -79.268091,
+     "6",
+     "Keep N past #20A and #22 to #24 at the bend."
+    ]
+   ],
+   "yd": 980,
+   "fromRoute": true,
+   "why": "Faces SW; S is a good wind, so scent goes NNW behind the stand. The big-bodied 8-pt tended a doe here in the rut.",
+   "pro": "Second rut: bucks check the doe groups around #24 again.",
+   "con": "Longest walk (~980 yd); SSE is a bit E of ideal, so keep the walk-in to the W side."
   },
   {
    "id": "11",
@@ -1018,390 +1595,9 @@
    ],
    "yd": 630,
    "fromRoute": true,
-   "why": "Faces E across its clearing; E-SE is its best wind, so scent goes W behind onto the road. Bucks and does seen here this season.",
-   "pro": "Close shots across the clearing suit a foggy morning.",
-   "con": "Deer also use the road behind (W), where your scent drifts."
-  },
-  {
-   "id": "17",
-   "route": [
-    [
-     36.198592,
-     -79.27422
-    ],
-    [
-     36.198549,
-     -79.274177
-    ],
-    [
-     36.198514,
-     -79.274134
-    ],
-    [
-     36.198471,
-     -79.274091
-    ],
-    [
-     36.198436,
-     -79.274037
-    ],
-    [
-     36.198393,
-     -79.273994
-    ],
-    [
-     36.19835,
-     -79.273951
-    ],
-    [
-     36.198315,
-     -79.273908
-    ],
-    [
-     36.198272,
-     -79.273865
-    ],
-    [
-     36.198237,
-     -79.273811
-    ],
-    [
-     36.198194,
-     -79.273768
-    ],
-    [
-     36.19816,
-     -79.273725
-    ],
-    [
-     36.198116,
-     -79.273682
-    ],
-    [
-     36.198082,
-     -79.273629
-    ],
-    [
-     36.198056,
-     -79.273575
-    ],
-    [
-     36.198021,
-     -79.273521
-    ],
-    [
-     36.197987,
-     -79.273467
-    ],
-    [
-     36.197952,
-     -79.273414
-    ],
-    [
-     36.197918,
-     -79.27336
-    ],
-    [
-     36.197892,
-     -79.273306
-    ],
-    [
-     36.197857,
-     -79.273252
-    ],
-    [
-     36.197822,
-     -79.273199
-    ],
-    [
-     36.197788,
-     -79.273145
-    ],
-    [
-     36.197753,
-     -79.273091
-    ],
-    [
-     36.197719,
-     -79.273037
-    ],
-    [
-     36.197684,
-     -79.272984
-    ],
-    [
-     36.19765,
-     -79.27293
-    ],
-    [
-     36.197615,
-     -79.272876
-    ],
-    [
-     36.19758,
-     -79.272822
-    ],
-    [
-     36.197572,
-     -79.272758
-    ],
-    [
-     36.197572,
-     -79.272693
-    ],
-    [
-     36.197572,
-     -79.272618
-    ],
-    [
-     36.197563,
-     -79.272553
-    ],
-    [
-     36.197554,
-     -79.272489
-    ],
-    [
-     36.197554,
-     -79.272414
-    ],
-    [
-     36.197554,
-     -79.272349
-    ],
-    [
-     36.197546,
-     -79.272285
-    ],
-    [
-     36.197546,
-     -79.27222
-    ],
-    [
-     36.197537,
-     -79.272156
-    ],
-    [
-     36.197537,
-     -79.27208
-    ],
-    [
-     36.197537,
-     -79.272016
-    ],
-    [
-     36.197537,
-     -79.271951
-    ],
-    [
-     36.197537,
-     -79.271876
-    ],
-    [
-     36.197529,
-     -79.271812
-    ],
-    [
-     36.197529,
-     -79.271747
-    ],
-    [
-     36.197563,
-     -79.271704
-    ],
-    [
-     36.197606,
-     -79.271661
-    ],
-    [
-     36.197641,
-     -79.271607
-    ],
-    [
-     36.197675,
-     -79.271564
-    ],
-    [
-     36.19771,
-     -79.2715
-    ],
-    [
-     36.197745,
-     -79.271446
-    ],
-    [
-     36.197779,
-     -79.271381
-    ],
-    [
-     36.197814,
-     -79.271317
-    ],
-    [
-     36.197848,
-     -79.271263
-    ],
-    [
-     36.197892,
-     -79.271209
-    ],
-    [
-     36.197926,
-     -79.271156
-    ],
-    [
-     36.197961,
-     -79.271102
-    ],
-    [
-     36.197995,
-     -79.271048
-    ],
-    [
-     36.198039,
-     -79.270994
-    ],
-    [
-     36.198073,
-     -79.270941
-    ],
-    [
-     36.198125,
-     -79.270908
-    ],
-    [
-     36.198185,
-     -79.270876
-    ],
-    [
-     36.198237,
-     -79.270844
-    ],
-    [
-     36.198289,
-     -79.270822
-    ],
-    [
-     36.19835,
-     -79.27079
-    ],
-    [
-     36.198402,
-     -79.270758
-    ],
-    [
-     36.198453,
-     -79.270736
-    ],
-    [
-     36.198505,
-     -79.270704
-    ],
-    [
-     36.198566,
-     -79.270672
-    ],
-    [
-     36.198566,
-     -79.270586
-    ],
-    [
-     36.198549,
-     -79.270511
-    ],
-    [
-     36.198531,
-     -79.270446
-    ],
-    [
-     36.198514,
-     -79.270382
-    ],
-    [
-     36.198497,
-     -79.270306
-    ],
-    [
-     36.198479,
-     -79.270242
-    ],
-    [
-     36.198453,
-     -79.270177
-    ],
-    [
-     36.198419,
-     -79.270113
-    ],
-    [
-     36.198393,
-     -79.270037
-    ],
-    [
-     36.198367,
-     -79.269973
-    ],
-    [
-     36.198324,
-     -79.269919
-    ],
-    [
-     36.198281,
-     -79.269865
-    ],
-    [
-     36.198246,
-     -79.269812
-    ],
-    [
-     36.198203,
-     -79.269758
-    ],
-    [
-     36.198151,
-     -79.269747
-    ],
-    [
-     36.19809,
-     -79.269747
-    ],
-    [
-     36.19805,
-     -79.269861
-    ]
-   ],
-   "walk": "Parking Pond → #17 · ~590 yd",
-   "steps": [
-    [
-     36.198358,
-     -79.273951,
-     "A",
-     "Parking Pond: head SE toward #12A."
-    ],
-    [
-     36.197572,
-     -79.272758,
-     "B",
-     "Just before #12A: turn left (E) past #12B."
-    ],
-    [
-     36.198566,
-     -79.270586,
-     "C",
-     "About halfway to #30: turn right (E) toward #17."
-    ],
-    [
-     36.198246,
-     -79.269865,
-     "D",
-     "#17 is just off the trail in the woods."
-    ]
-   ],
-   "yd": 590,
-   "fromRoute": true,
-   "why": "Faces S; E and SE are good winds, so scent goes W-NW away from the front. Doe reported here.",
-   "pro": "Wind gets even better as it turns SE by 9-10.",
-   "con": "Fewer recent reports than #20A or #11; #17A is only ~70 yd away, so take one or the other."
+   "why": "Faces E across its clearing; SE is a good wind, so scent goes NNW behind onto the road.",
+   "pro": "Close shots across the clearing; bucks and does seen here this season.",
+   "con": "Below the top 4: deer also use the road behind (NW), where your scent drifts."
   },
   {
    "id": "26",
@@ -1460,9 +1656,9 @@
    ],
    "yd": 250,
    "fromRoute": true,
-   "why": "Faces E over the field; E-SE is in your face and scent goes W toward the clubhouse. A deer came right under it in November.",
-   "pro": "Shortest walk (~250 yd), easy to find in dense fog.",
-   "con": "Closest stand to the clubhouse, so traffic; blank sit here Nov 21."
+   "why": "Faces E over the field; SE is a good wind and N/S is a crosswind, so scent goes NNW toward the clubhouse.",
+   "pro": "Shortest walk (~250 yd).",
+   "con": "Below the top 4: closest stand to the clubhouse; blank sit here Nov 21."
   },
   {
    "id": "17A",
@@ -1825,155 +2021,9 @@
    ],
    "yd": 600,
    "fromRoute": true,
-   "why": "Faces W, but deer come from behind (E); E-SE is a good wind for it.",
-   "pro": "Right wind; short-range stand for the fog.",
+   "why": "Faces W, but deer come from behind (E); SE is a good wind for it.",
+   "pro": "Right wind; short-range stand.",
    "con": "Below the top 4: ~70 yd from #17, so take one or the other."
-  },
-  {
-   "id": "9L",
-   "route": [
-    [
-     36.198592,
-     -79.27422
-    ],
-    [
-     36.198116,
-     -79.273682
-    ],
-    [
-     36.19758,
-     -79.272822
-    ],
-    [
-     36.197416,
-     -79.27293
-    ],
-    [
-     36.197252,
-     -79.273113
-    ],
-    [
-     36.195739,
-     -79.274113
-    ],
-    [
-     36.195307,
-     -79.275725
-    ],
-    [
-     36.195722,
-     -79.276639
-    ],
-    [
-     36.19571,
-     -79.27662
-    ],
-    [
-     36.195,
-     -79.27692
-    ]
-   ],
-   "walk": "Parking Pond → #9L · ~810 yd",
-   "steps": [
-    [
-     36.198358,
-     -79.273951,
-     "A",
-     "Parking Pond: head SE toward #12A."
-    ],
-    [
-     36.197295,
-     -79.27308,
-     "B",
-     "#12A: bear SW past the Refuge Pond."
-    ],
-    [
-     36.195739,
-     -79.274113,
-     "C",
-     "Crossroads by the Refuge blind: turn right (W) past #10."
-    ],
-    [
-     36.195307,
-     -79.276747,
-     "D",
-     "Past 9B: walk the field edge into the clearing to the S; #9L is at its SW tip."
-    ]
-   ],
-   "yd": 810,
-   "fromRoute": true,
-   "why": "Favorite; faces NE, and E is a good wind early.",
-   "pro": "Watches the #9 field's NE side.",
-   "con": "Below the top 4: wind turns SE by 9, drifting scent NW; ~810-yd walk in fog."
-  },
-  {
-   "id": "9B",
-   "route": [
-    [
-     36.198592,
-     -79.27422
-    ],
-    [
-     36.198116,
-     -79.273682
-    ],
-    [
-     36.19758,
-     -79.272822
-    ],
-    [
-     36.197416,
-     -79.27293
-    ],
-    [
-     36.197252,
-     -79.273113
-    ],
-    [
-     36.195739,
-     -79.274113
-    ],
-    [
-     36.195307,
-     -79.275725
-    ],
-    [
-     36.195722,
-     -79.276639
-    ]
-   ],
-   "walk": "Parking Pond → #9B · ~720 yd",
-   "steps": [
-    [
-     36.198358,
-     -79.273951,
-     "A",
-     "Parking Pond: head SE toward #12A."
-    ],
-    [
-     36.197295,
-     -79.27308,
-     "B",
-     "#12A: bear SW past the Refuge Pond."
-    ],
-    [
-     36.195739,
-     -79.274113,
-     "C",
-     "Crossroads by the Refuge blind: turn right (W) past #10."
-    ],
-    [
-     36.19535,
-     -79.276048,
-     "D",
-     "#9 field: the box is in the NW part between two trees."
-    ]
-   ],
-   "yd": 720,
-   "fromRoute": true,
-   "why": "Favorite box over the #9 field; faces SW, so the ESE wind comes from behind-left and scent drifts WNW.",
-   "pro": "Long looks across the field once the fog lifts.",
-   "con": "Below the top 4: quartering-behind wind, and fog may hide the field until 9-10."
   }
  ],
  "taken": [],
@@ -3682,7 +3732,7 @@
   "wake": "",
   "inStand": "",
   "leave": "",
-  "note": "Sun PM (after 12:30): SSE 8-9, gusts ~17, warm mid-60s, cloudy; storms move in late evening. Same S/SE stands: #20A, #17, #11, #26."
+  "note": "Mon AM: front clears overnight after ~1 in of rain; a few early showers, then NW 10-12 with gusts near 30, mild. NW stands: #15, #30, #16, #22, #5."
  },
  "parking": [
   36.198592,
@@ -3760,7 +3810,7 @@
    ],
    "yd": 720,
    "fromRoute": true,
-   "why": "E and SE are its bad winds: scent goes NW up the cut it watches.",
+   "why": "S and SE are its bad winds: scent goes NNW up the cut it watches.",
    "tag": "Wrong wind"
   },
   {
@@ -3826,7 +3876,83 @@
    ],
    "yd": 540,
    "fromRoute": true,
-   "why": "E and SE are bad winds: scent goes W onto the W gully and the route behind the stand.",
+   "why": "S and SE are bad winds: scent goes NNW onto the travel route behind the stand.",
+   "tag": "Wrong wind"
+  },
+  {
+   "id": "9L",
+   "route": [
+    [
+     36.198592,
+     -79.27422
+    ],
+    [
+     36.198116,
+     -79.273682
+    ],
+    [
+     36.19758,
+     -79.272822
+    ],
+    [
+     36.197416,
+     -79.27293
+    ],
+    [
+     36.197252,
+     -79.273113
+    ],
+    [
+     36.195739,
+     -79.274113
+    ],
+    [
+     36.195307,
+     -79.275725
+    ],
+    [
+     36.195722,
+     -79.276639
+    ],
+    [
+     36.19571,
+     -79.27662
+    ],
+    [
+     36.195,
+     -79.27692
+    ]
+   ],
+   "walk": "Parking Pond → #9L · ~810 yd",
+   "steps": [
+    [
+     36.198358,
+     -79.273951,
+     "A",
+     "Parking Pond: head SE toward #12A."
+    ],
+    [
+     36.197295,
+     -79.27308,
+     "B",
+     "#12A: bear SW past the Refuge Pond."
+    ],
+    [
+     36.195739,
+     -79.274113,
+     "C",
+     "Crossroads by the Refuge blind: turn right (W) past #10."
+    ],
+    [
+     36.195307,
+     -79.276747,
+     "D",
+     "Past 9B: walk the field edge into the clearing to the S; #9L is at its SW tip."
+    ]
+   ],
+   "yd": 810,
+   "fromRoute": true,
+   "why": "Faces NE and S is a bad wind: scent goes out front over the field's NE side. Sit 9B instead.",
    "tag": "Wrong wind"
   },
   {
@@ -3950,7 +4076,7 @@
    ],
    "yd": 940,
    "fromRoute": true,
-   "why": "E is its bad wind: scent goes W out front into the cut.",
+   "why": "SSE pushes scent N along the #16–#15 trail it watches.",
    "tag": "Wrong wind"
   },
   {
@@ -4050,8 +4176,8 @@
    ],
    "yd": 830,
    "fromRoute": true,
-   "why": "Faces W; E-ESE blows scent out front into the cut it watches.",
-   "tag": "Wrong wind"
+   "why": "Faces W and wants W-SW; SSE drifts scent N along the cut. Better another day.",
+   "tag": "Better on W"
   },
   {
    "id": "5",
@@ -4112,115 +4238,7 @@
    ],
    "yd": 330,
    "fromRoute": true,
-   "why": "E and SE are bad winds: scent goes W toward the Duke Forest line deer come from.",
-   "tag": "Wrong wind"
-  },
-  {
-   "id": "24",
-   "route": [
-    [
-     36.203217,
-     -79.272392
-    ],
-    [
-     36.202957,
-     -79.272338
-    ],
-    [
-     36.202525,
-     -79.271478
-    ],
-    [
-     36.202222,
-     -79.271263
-    ],
-    [
-     36.202188,
-     -79.270543
-    ],
-    [
-     36.202542,
-     -79.270037
-    ],
-    [
-     36.202171,
-     -79.269919
-    ],
-    [
-     36.201704,
-     -79.269704
-    ],
-    [
-     36.20147,
-     -79.268134
-    ],
-    [
-     36.201514,
-     -79.268091
-    ],
-    [
-     36.201963,
-     -79.268091
-    ],
-    [
-     36.202793,
-     -79.267887
-    ],
-    [
-     36.203467,
-     -79.267801
-    ],
-    [
-     36.204124,
-     -79.268038
-    ],
-    [
-     36.2046,
-     -79.268306
-    ]
-   ],
-   "walk": "Clubhouse → #24 · ~980 yd",
-   "steps": [
-    [
-     36.202828,
-     -79.272285,
-     "1",
-     "Clubhouse: head SE to the #27 corner."
-    ],
-    [
-     36.202222,
-     -79.271263,
-     "2",
-     "#27: turn left (E)."
-    ],
-    [
-     36.202214,
-     -79.2705,
-     "3",
-     "Dark tree line: turn left (N) up to the Penthouse."
-    ],
-    [
-     36.202542,
-     -79.270037,
-     "4",
-     "Penthouse: turn right (SE) toward the #21 field."
-    ],
-    [
-     36.201514,
-     -79.268091,
-     "5",
-     "Past #21, before #19A: turn left (N) along the property line."
-    ],
-    [
-     36.201963,
-     -79.268091,
-     "6",
-     "Keep N past #20A and #22 to #24 at the bend."
-    ]
-   ],
-   "yd": 980,
-   "fromRoute": true,
-   "why": "E is a bad wind: scent goes W onto the lanes in front of the stand.",
+   "why": "SE is a bad wind: scent goes NW toward the Duke Forest line deer come from.",
    "tag": "Wrong wind"
   }
  ],
@@ -4253,73 +4271,88 @@
   "W": "the #19A cutoff"
  },
  "wx": {
-  "src": "AccuWeather Mebane hourly + current, 4:15 AM Sun",
-  "headline": "Mild and foggy: 49-53°, damp. Light E 5 turning ESE 6, then SE by 10; gusts under 10.",
-  "sky": "Dense fog (visibility near zero early), cloudy",
-  "rain": "Dry sit (0%); rain and storms tonight",
+  "src": "AccuWeather Mebane hourly + current, 9:40 AM Sun",
+  "headline": "Warm, humid and breezy: 63-67°. Steady SSE 7-9, gusts 17-20; storms hold off until after dark.",
+  "sky": "Cloudy",
+  "rain": "Dry sit (under 10%); storms tonight",
   "hours": [
    [
-    "6am",
-    51,
-    "E",
-    5,
-    9,
-    0
-   ],
-   [
-    "7am",
-    49,
-    "E",
-    5,
+    "12pm",
+    63,
+    "SSE",
     8,
+    15,
     0
    ],
    [
-    "8am",
-    50,
-    "ESE",
-    6,
+    "1pm",
+    65,
+    "SSE",
+    9,
+    17,
+    0
+   ],
+   [
+    "2pm",
+    67,
+    "SSE",
+    9,
+    17,
+    0
+   ],
+   [
+    "3pm",
+    66,
+    "SSE",
+    8,
+    17,
+    0
+   ],
+   [
+    "4pm",
+    65,
+    "SSE",
     7,
+    17,
     0
    ],
    [
-    "9am",
-    53,
-    "ESE",
-    6,
+    "5pm",
+    63,
+    "SSE",
     8,
+    20,
     0
    ],
    [
-    "10am",
-    57,
-    "SE",
-    6,
+    "6pm",
+    62,
+    "SSE",
     9,
+    21,
     0
    ]
   ],
   "marks": {
-   "6am": "6:44 legal",
-   "7am": "7:14 sunrise",
-   "9am": "9:30 unload (Sunday)"
+   "12pm": "12:30 firearms OK (Sunday)",
+   "5pm": "5:02 sunset · 5:32 legal end"
   },
   "notes": [
    [
-    "Coldest",
-    "49° at 7 AM (feels 48)"
+    "Warmest",
+    "67° at 2 PM (feels 65)"
    ],
    [
     "Scent",
-    "Drifts W, then NW as the wind goes SE"
+    "Goes NNW all sit"
    ],
    [
     "Pressure",
-    "30.07, falling ahead of tonight's front"
+    "30.07 and falling ahead of tonight's front; deer often move before it"
    ],
    [
-    "Fog",
-    "Advisory until 10 AM; short shots, know your backstop"
+    "Storms",
+    "Rain and storms after dark: get down at 5:32 and head out"
    ],
    [
     "Moon",
@@ -4348,5 +4381,5 @@
   36.1979,
   -79.27529
  ],
- "altLabel": "Sunday evening option"
+ "altLabel": "Monday morning option"
 }
